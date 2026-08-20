@@ -8,6 +8,7 @@
     </head>
     <body>
         <div class="center">
+            <div class="twobox">
             <div class="box">
             <h1>
                 Top 5 facts about me
@@ -31,6 +32,12 @@
                     </li>
                 </ol>
             </h3>
+            </div>
+            <button onclick="document.getElementById('myusic').play(); document.getElementById('popup').style.display='block';">Click me for a cool surprise!</button>
+            <audio id="myusic" src="poppy.mp3"></audio>
+            </div>
+            <div class="outside">
+                <p class="textone" id="popup" style="display:none;">Now playing: Altar - Poppy</p>
             </div>
         </div>
     </body>
