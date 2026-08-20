@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box {
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: lightblue;
+    width:fit-content;
+    padding: 15px;
+}
+h1 {
+    text-align: center;
+}
